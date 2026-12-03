@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://midlife-aggro.com/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/guides/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/guides/drakefire-amulet/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/guides/raid-launch-dec-9/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/guides/low-level-fishing-gold/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/characters/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://midlife-aggro.com/calendar/</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>
