@@ -1,0 +1,128 @@
+/* Midlife Aggro - shared site styles. Dark WoW-ish theme, mobile first, no frameworks. */
+
+:root {
+  --bg: #0d0f14;
+  --bg-panel: #161a22;
+  --bg-panel-2: #1d222d;
+  --ink: #e8e2d4;
+  --ink-dim: #b3ab97;
+  --gold: #f0b429;
+  --gold-soft: #c9a227;
+  --accent: #7fb069;
+  --danger: #d1603d;
+  --line: #2c3242;
+  --link: #ffd75e;
+  --max: 68rem;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .brand, .btn, nav, .tagline, th {
+  font-family: "Cinzel", Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: #fff; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 1rem; }
+
+/* Header */
+.site-header {
+  border-bottom: 2px solid var(--gold-soft);
+  background: linear-gradient(180deg, #141821, #0d0f14);
+}
+.site-header .wrap {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.5rem;
+  padding-top: 0.9rem; padding-bottom: 0.9rem;
+}
+.brand { font-size: 1.45rem; font-weight: 800; color: var(--gold); text-decoration: none; }
+.brand:hover { color: var(--gold); }
+.site-header nav { margin-left: auto; display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.site-header nav a { color: var(--ink); text-decoration: none; font-size: 0.95rem; }
+.site-header nav a:hover { color: var(--gold); }
+
+/* Hero */
+.hero {
+  padding: 3rem 0 2.2rem;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(240, 180, 41, 0.12), transparent 60%),
+    var(--bg);
+}
+.hero h1 { font-size: 2.3rem; margin: 0 0 0.4rem; color: var(--gold); line-height: 1.2; }
+.tagline { font-size: 1.15rem; color: var(--ink); margin: 0.2rem 0 1rem; text-transform: uppercase; }
+.hero p.lede { max-width: 42rem; margin: 0 auto 1.4rem; color: var(--ink-dim); }
+
+.btn {
+  display: inline-block; padding: 0.65rem 1.3rem; margin: 0.25rem;
+  background: var(--gold); color: #1a1405; font-weight: 700;
+  border-radius: 6px; text-decoration: none; border: 1px solid var(--gold-soft);
+}
+.btn:hover { background: #ffc94d; color: #1a1405; }
+.btn.ghost { background: transparent; color: var(--gold); }
+.btn.ghost:hover { background: rgba(240, 180, 41, 0.12); }
+
+/* Sections and cards */
+section { padding: 1.6rem 0; }
+h2 { color: var(--gold); font-size: 1.6rem; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; }
+h3 { color: var(--ink); font-size: 1.2rem; margin-bottom: 0.3rem; }
+
+.card {
+  background: var(--bg-panel); border: 1px solid var(--line); border-radius: 10px;
+  padding: 1.1rem 1.2rem; margin: 1rem 0;
+}
+.card h3 { margin-top: 0; }
+
+.grid { display: grid; gap: 1rem; }
+@media (min-width: 640px) { .grid.two { grid-template-columns: 1fr 1fr; } }
+
+.callout {
+  border-left: 4px solid var(--gold); background: var(--bg-panel-2);
+  padding: 0.9rem 1.1rem; margin: 1.2rem 0; border-radius: 0 8px 8px 0;
+}
+.callout.warn { border-left-color: var(--danger); }
+.callout strong { color: var(--gold); }
+.callout.warn strong { color: var(--danger); }
+
+.src { color: var(--ink-dim); font-size: 0.88rem; }
+.src a { color: var(--ink-dim); }
+
+/* Tables */
+.table-scroll { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; min-width: 34rem; background: var(--bg-panel); }
+th, td { border: 1px solid var(--line); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
+th { background: var(--bg-panel-2); color: var(--gold); font-size: 0.95rem; }
+td { font-size: 0.98rem; }
+
+/* Socials and footer */
+.socials { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1rem 0; }
+.socials a {
+  background: var(--bg-panel); border: 1px solid var(--line); border-radius: 8px;
+  padding: 0.55rem 1rem; color: var(--ink); text-decoration: none; font-family: "Cinzel", Georgia, serif;
+}
+.socials a:hover { border-color: var(--gold); color: var(--gold); }
+
+.site-footer {
+  border-top: 1px solid var(--line); margin-top: 2rem; padding: 1.4rem 0 2rem;
+  color: var(--ink-dim); font-size: 0.92rem; text-align: center;
+}
+
+ul { padding-left: 1.3rem; }
+li { margin: 0.3rem 0; }
+
+@media (min-width: 640px) {
+  .hero h1 { font-size: 3rem; }
+  body { font-size: 1.1rem; }
+}
