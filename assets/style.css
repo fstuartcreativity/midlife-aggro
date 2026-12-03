@@ -36,6 +36,8 @@ h1, h2, h3, .brand, .btn, nav, .tagline, th {
 a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
 a:hover { color: #fff; }
 
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1rem; }
 
 /* Header */
