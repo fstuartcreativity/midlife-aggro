@@ -128,3 +128,11 @@ li { margin: 0.3rem 0; }
   .hero h1 { font-size: 3rem; }
   body { font-size: 1.1rem; }
 }
+
+.signup { border: 1px solid var(--gold); border-radius: 10px; padding: 28px 24px; margin: 40px 0; text-align: center; background: var(--surface, #14161d); }
+.signup h2 { margin-top: 0; }
+.signup-label { position: absolute; left: -9999px; }
+.signup-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+.signup-row input { flex: 1 1 260px; max-width: 380px; padding: 12px 14px; font-size: 16px; border-radius: 6px; border: 1px solid #3a3f4d; background: #0d0f14; color: #f2f2f2; }
+.signup-row button { padding: 12px 22px; font-size: 16px; font-weight: 700; border: none; border-radius: 6px; background: var(--gold); color: #14100a; cursor: pointer; }
+.signup-note { font-size: 13px; opacity: 0.75; margin-bottom: 0; }
